@@ -1,0 +1,3 @@
+Welcome to the scheduless wiki! - Currently a self reference guide for the developers.
+
+Links for Scrum master: https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/
